@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — Credano</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #faf8f5;
+      color: #2c1a0e;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #8B5E3C 0%, #5C3A1E 100%);
+      color: white;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    header .logo {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    header .subtitle {
+      font-size: 15px;
+      opacity: 0.8;
+      margin-bottom: 4px;
+    }
+
+    header .updated {
+      font-size: 13px;
+      opacity: 0.6;
+    }
+
+    .lang-switcher {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .lang-btn {
+      background: rgba(255,255,255,0.15);
+      border: 1.5px solid rgba(255,255,255,0.4);
+      color: white;
+      padding: 6px 18px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.2s;
+      text-decoration: none;
+    }
+
+    .lang-btn:hover, .lang-btn.active {
+      background: rgba(255,255,255,0.3);
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .section {
+      background: white;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+      border: 1px solid #ede5dc;
+      box-shadow: 0 2px 12px rgba(139,94,60,0.06);
+    }
+
+    .section h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #8B5E3C;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section h2 .num {
+      background: #8B5E3C;
+      color: white;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .section h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #5C3A1E;
+      margin: 18px 0 8px;
+    }
+
+    .section p {
+      font-size: 14.5px;
+      color: #4a3020;
+      margin-bottom: 10px;
+    }
+
+    .section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .section ul li {
+      font-size: 14.5px;
+      color: #4a3020;
+      padding: 5px 0 5px 22px;
+      position: relative;
+    }
+
+    .section ul li::before {
+      content: '•';
+      color: #8B5E3C;
+      font-weight: 700;
+      position: absolute;
+      left: 6px;
+    }
+
+    .section a {
+      color: #8B5E3C;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .section a:hover { text-decoration: underline; }
+
+    .highlight {
+      background: #f5f0eb;
+      border-left: 3px solid #8B5E3C;
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      margin: 12px 0;
+      font-size: 14px;
+      color: #3a2010;
+    }
+
+    .warning {
+      background: linear-gradient(135deg, #8B5E3C 0%, #5C3A1E 100%);
+      color: white;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 20px rgba(139,94,60,0.25);
+    }
+
+    .warning h2 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      opacity: 0.9;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .warning p {
+      font-size: 14px;
+      line-height: 1.7;
+      opacity: 0.9;
+      margin-bottom: 12px;
+    }
+
+    .warning p:last-child { margin-bottom: 0; }
+
+    .contact-btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: #8B5E3C;
+      color: white;
+      padding: 10px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+
+    .contact-btn:hover { background: #5C3A1E; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: #7a6555;
+    }
+
+    .lang-section { display: none; }
+    .lang-section.visible { display: block; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Credano</div>
+  <div class="subtitle">Terms of Service / Условия использования</div>
+  <div class="updated">Last updated: March 2026</div>
+  <div class="lang-switcher">
+    <a class="lang-btn active" onclick="switchLang('ru', this)">РУС</a>
+    <a class="lang-btn" onclick="switchLang('en', this)">ENG</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ══════════ РУССКАЯ ВЕРСИЯ ══════════ -->
+  <div class="lang-section visible" id="lang-ru">
+
+    <div class="section">
+      <h2><span class="num">1</span>Общие положения</h2>
+      <p>Настоящие Условия использования регулируют использование мобильного приложения <strong>Credano</strong>. Используя приложение, вы подтверждаете, что ознакомились с настоящими Условиями и соглашаетесь с ними.</p>
+      <div class="highlight">Если вы не согласны с настоящими Условиями, пожалуйста, прекратите использование приложения.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">2</span>Описание сервиса</h2>
+      <p>Credano — информационный агрегатор финансовых предложений. Приложение:</p>
+      <ul>
+        <li>Отображает предложения по займам и кредитам от сторонних финансовых организаций</li>
+        <li>Предоставляет кредитный калькулятор для расчёта платежей</li>
+        <li>Помогает сравнить условия различных партнёров</li>
+        <li>Перенаправляет пользователей на сайты партнёров для оформления заявки</li>
+      </ul>
+      <div class="highlight"><strong>Credano НЕ является кредитором.</strong> Мы не выдаём займы, не принимаем заявки на кредиты и не участвуем в кредитных сделках.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">3</span>Условия использования</h2>
+      <h3>3.1 Возраст пользователей</h3>
+      <p>Приложение предназначено исключительно для лиц <strong>старше 18 лет</strong>. Используя приложение, вы подтверждаете, что достигли совершеннолетия в вашей стране.</p>
+      <h3>3.2 Разрешённое использование</h3>
+      <ul>
+        <li>Просмотр и сравнение финансовых предложений партнёров</li>
+        <li>Использование кредитного калькулятора</li>
+        <li>Переход на сайты партнёров для оформления заявок</li>
+      </ul>
+      <h3>3.3 Запрещённое использование</h3>
+      <ul>
+        <li>Использование приложения в незаконных целях</li>
+        <li>Попытки взлома, обхода или нарушения работы приложения</li>
+        <li>Автоматический сбор данных из приложения (парсинг)</li>
+        <li>Использование приложения лицами моложе 18 лет</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">4</span>Партнёры и сторонние сайты</h2>
+      <p>При нажатии кнопки "Оформить заявку" вы переходите на сайт стороннего партнёра. Credano не несёт ответственности за:</p>
+      <ul>
+        <li>Содержимое сайтов партнёров</li>
+        <li>Условия займов и кредитов, предлагаемых партнёрами</li>
+        <li>Решения партнёров об одобрении или отказе в кредите</li>
+        <li>Любые действия партнёров в отношении ваших персональных данных</li>
+      </ul>
+      <p>Перед оформлением заявки внимательно ознакомьтесь с условиями выбранного партнёра.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">5</span>Точность информации</h2>
+      <p>Информация в приложении предоставляется в информационных целях и может не отражать актуальные условия партнёров. Credano не гарантирует:</p>
+      <ul>
+        <li>Актуальность процентных ставок и условий займов</li>
+        <li>Доступность предложений в конкретный момент времени</li>
+        <li>Одобрение кредита у любого из партнёров</li>
+      </ul>
+      <div class="highlight">Всегда проверяйте актуальные условия непосредственно на сайте партнёра перед оформлением заявки.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">6</span>Кредитный калькулятор</h2>
+      <p>Кредитный калькулятор в приложении предназначен исключительно для ориентировочных расчётов. Результаты расчётов:</p>
+      <ul>
+        <li>Носят информационный характер и не являются офертой</li>
+        <li>Могут отличаться от реальных условий партнёров</li>
+        <li>Не гарантируют одобрения кредита на рассчитанных условиях</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">7</span>Интеллектуальная собственность</h2>
+      <p>Все права на приложение Credano, включая дизайн, логотипы, тексты и программный код, принадлежат разработчикам приложения. Запрещается копировать, воспроизводить или распространять любые материалы приложения без письменного разрешения.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">8</span>Ограничение ответственности</h2>
+      <p>В максимальной степени, допустимой действующим законодательством, Credano не несёт ответственности за:</p>
+      <ul>
+        <li>Убытки, возникшие в результате использования приложения</li>
+        <li>Убытки, возникшие в результате оформления займа у партнёра</li>
+        <li>Перебои в работе приложения или недоступность сервиса</li>
+        <li>Решения пользователей, принятые на основе информации из приложения</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">9</span>Изменение условий</h2>
+      <p>Мы оставляем за собой право изменять настоящие Условия в любое время. Дата последнего обновления указана в начале документа. Продолжение использования приложения после изменений означает ваше согласие с новыми условиями.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">10</span>Применимое право</h2>
+      <p>Настоящие Условия регулируются законодательством страны регистрации разработчика. Все споры разрешаются в соответствии с действующим законодательством.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">11</span>Контакты</h2>
+      <p>По вопросам, связанным с настоящими Условиями использования:</p>
+      <a href="mailto:credano.loan@gmail.com" class="contact-btn">credano.loan@gmail.com</a>
+    </div>
+
+    <div class="warning">
+      <h2>⚠️ Важное предупреждение</h2>
+      <p>Займы и кредиты несут финансовые обязательства. Перед оформлением любого займа убедитесь, что понимаете все условия: процентную ставку, срок, штрафы за просрочку и полную стоимость кредита.</p>
+      <p>Credano не несёт ответственности за финансовые решения пользователей. Диапазон ставок партнёров: <strong>от 0% до 999% годовых</strong>. Сроки: <strong>от 1 дня до 30 лет</strong>.</p>
+    </div>
+
+  </div>
+
+  <!-- ══════════ ENGLISH VERSION ══════════ -->
+  <div class="lang-section" id="lang-en">
+
+    <div class="section">
+      <h2><span class="num">1</span>General Provisions</h2>
+      <p>These Terms of Service govern the use of the mobile application <strong>Credano</strong>. By using the application, you confirm that you have read and agree to these Terms.</p>
+      <div class="highlight">If you do not agree to these Terms, please stop using the application.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">2</span>Description of Service</h2>
+      <p>Credano is an informational loan aggregator application. The app:</p>
+      <ul>
+        <li>Displays loan and credit offers from third-party financial organizations</li>
+        <li>Provides a loan calculator for payment estimation</li>
+        <li>Helps compare conditions of various partners</li>
+        <li>Redirects users to partner websites to submit applications</li>
+      </ul>
+      <div class="highlight"><strong>Credano is NOT a lender.</strong> We do not issue loans, accept loan applications, or participate in credit transactions.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">3</span>Terms of Use</h2>
+      <h3>3.1 User Age</h3>
+      <p>The application is intended exclusively for persons <strong>over 18 years of age</strong>. By using the app, you confirm that you have reached the age of majority in your country.</p>
+      <h3>3.2 Permitted Use</h3>
+      <ul>
+        <li>Viewing and comparing partner financial offers</li>
+        <li>Using the loan calculator</li>
+        <li>Navigating to partner websites to submit applications</li>
+      </ul>
+      <h3>3.3 Prohibited Use</h3>
+      <ul>
+        <li>Using the app for illegal purposes</li>
+        <li>Attempting to hack, bypass, or disrupt app functionality</li>
+        <li>Automated data collection (scraping) from the app</li>
+        <li>Use by persons under 18 years of age</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">4</span>Partners and Third-Party Sites</h2>
+      <p>When you tap "Apply Now" you are redirected to a third-party partner's website. Credano is not responsible for:</p>
+      <ul>
+        <li>The content of partner websites</li>
+        <li>Loan and credit terms offered by partners</li>
+        <li>Partners' decisions to approve or reject applications</li>
+        <li>Any actions of partners regarding your personal data</li>
+      </ul>
+      <p>Please carefully review the terms of your chosen partner before submitting an application.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">5</span>Accuracy of Information</h2>
+      <p>Information in the app is provided for informational purposes and may not reflect current partner conditions. Credano does not guarantee:</p>
+      <ul>
+        <li>The accuracy of interest rates and loan terms</li>
+        <li>Availability of offers at any specific time</li>
+        <li>Loan approval from any of the partners</li>
+      </ul>
+      <div class="highlight">Always verify current terms directly on the partner's website before submitting an application.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">6</span>Loan Calculator</h2>
+      <p>The loan calculator in the app is intended for approximate calculations only. Calculation results:</p>
+      <ul>
+        <li>Are for informational purposes only and do not constitute an offer</li>
+        <li>May differ from actual partner conditions</li>
+        <li>Do not guarantee loan approval on the calculated terms</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">7</span>Intellectual Property</h2>
+      <p>All rights to the Credano application, including design, logos, texts, and code, belong to the application developers. Copying, reproducing, or distributing any app materials without written permission is prohibited.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">8</span>Limitation of Liability</h2>
+      <p>To the maximum extent permitted by applicable law, Credano is not liable for:</p>
+      <ul>
+        <li>Losses arising from the use of the application</li>
+        <li>Losses arising from taking a loan from a partner</li>
+        <li>App outages or service unavailability</li>
+        <li>User decisions made based on information from the app</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">9</span>Changes to Terms</h2>
+      <p>We reserve the right to modify these Terms at any time. The date of the last update is indicated at the top of this document. Continued use of the app after changes constitutes your agreement to the new terms.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">10</span>Governing Law</h2>
+      <p>These Terms are governed by the laws of the developer's country of registration. All disputes are resolved in accordance with applicable law.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">11</span>Contact Us</h2>
+      <p>For questions related to these Terms of Service:</p>
+      <a href="mailto:credano.loan@gmail.com" class="contact-btn">credano.loan@gmail.com</a>
+    </div>
+
+    <div class="warning">
+      <h2>⚠️ Important Warning</h2>
+      <p>Loans and credits carry financial obligations. Before taking any loan, make sure you understand all terms: interest rate, term, late payment penalties, and total cost of credit.</p>
+      <p>Credano is not responsible for users' financial decisions. Partner rates range from <strong>0% to 999% per annum</strong>. Terms range from <strong>1 day to 30 years</strong>.</p>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Credano. All rights reserved.
+</footer>
+
+<script>
+  function switchLang(lang, btn) {
+    document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('visible'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('visible');
+    btn.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
